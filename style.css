@@ -1,0 +1,94 @@
+body{
+font-family:Arial,sans-serif;
+background-color:#f4f4f4;
+margin:0;
+padding:0;
+}
+header{
+background-color:#0077cc;
+text-align:center;
+color:white;
+padding:30px;
+}
+.about{
+padding:30px;
+text-align:center;
+}
+.about h2{
+color:darkblue;
+}
+.about p{
+font-size:18px;
+color:#555;
+}
+.about button{
+background-color:#0077cc;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+.about button:hover{
+background-color:#005fa3;
+}
+.container{
+width:90%;
+margin:auto;
+}
+.about ul{
+text-align:left;
+display:inline-block;
+}
+footer{
+background-color:#0077cc;
+color:white;
+margin-top:30px;
+padding:20px;
+text-align:center;
+}
+footer p{
+color:white;
+margin:0;
+}
+nav{
+background-color:#0077cc;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+}
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+nav ul li{
+cursor:pointer;
+}
+.hero{
+background-color:white;
+color:gray;
+padding:60px 20px;
+text-align:center;
+}
+.hero h1{
+color:#0077cc;
+}
+.hero button{
+background-color:#0077cc;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+img{
+width:100%;
+border-radius:10px;
+}
+.hero img{
+margin:20px 0;
+}
